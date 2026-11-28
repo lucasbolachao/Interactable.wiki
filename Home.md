@@ -45,3 +45,19 @@ livre e na curiosidade do jogador.
 
 Experimente combinar diferentes objetos para descobrir
 novas interações!
+
+## Acessibilidade
+
+O Interactable foi projetado para reduzir a dependência
+de instruções escritas, utilizando elementos visuais,
+ícones, animações e interações intuitivas.
+
+Entre os recursos de acessibilidade estão:
+
+- Interface baseada em imagens.
+- Ícones grandes e identificáveis.
+- Mecânicas simples.
+- Ausência de limites de tempo.
+- Liberdade de experimentação.
+- Controle da simulação por meio da pausa.
+- Feedback visual das interações.
